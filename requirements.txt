@@ -1,0 +1,12 @@
+torch==2.14.1
+torchvision==0.29.2
+Pillow
+numpy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+timm==1.0.32
+opencv-python
+tqdm
+tabulate
